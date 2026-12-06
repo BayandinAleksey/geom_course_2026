@@ -1,0 +1,9 @@
+Формы массивов:
+pressure_matrix: (13, 2)
+pressure_cube: (2, 13, 2)
+
+Минимум, максимум и среднее:
+pressure_mpa: None
+radius_m: None
+thickness_m: None
+porosity_fraction: None
